@@ -1,10 +1,14 @@
 <template>
   <div>
     <header class="top-bar">
-      <h1>Kid Calendar</h1>
+      <div class="brand">
+        <span class="logo-icon">💸</span>
+        <h1>Bill Tracker</h1>
+      </div>
       <nav class="actions">
         <RouterLink to="/" class="nav-link" :class="{ active: route.path === '/' }">Calendar</RouterLink>
-        <RouterLink to="/admin" class="nav-link" :class="{ active: route.path === '/admin' }">Admin</RouterLink>
+        <RouterLink to="/dashboard" class="nav-link" :class="{ active: route.path === '/dashboard' }">Dashboard</RouterLink>
+        <RouterLink to="/admin" class="nav-link" :class="{ active: route.path === '/admin' }">Manage Bills</RouterLink>
       </nav>
     </header>
 
